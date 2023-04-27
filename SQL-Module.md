@@ -71,4 +71,9 @@ with SqlServer(server=SQL_SERVER, db=DATABASE, table=TABLE_NAME) as my_sql:
     my_sql.delete(field='id', value=FIELDS['id'])
 ```
 
+
+***
+
 ## Using Table Scripts
+    There are additional Python scripts in the SQL directory.
+    These scripts create tables in the SQL server. These should just be run from this directory.
