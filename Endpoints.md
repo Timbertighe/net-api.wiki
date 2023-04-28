@@ -1,9 +1,9 @@
 # Sites
 ## Endpoint
-    GET		/sites
-    POST	/sites
-    PATCH	/sites
-    DELETE	/sites
+    GET         /sites
+    POST        /sites
+    PATCH       /sites
+    DELETE      /sites
 
 
 &nbsp;
@@ -61,10 +61,10 @@ A site can be removed by sending a DELETE to the /sites endpoint. This needs to 
 # Devices in a Site
 
 ## Endpoint
-    GET		/sites/:site_id
-    POST	/sites/:site_id
-    PATCH	/sites/:site_id
-    DELETE	/sites/:site_id
+    GET         /sites/:site_id
+    POST        /sites/:site_id
+    PATCH       /sites/:site_id
+    DELETE      /sites/:site_id
 
 
 &nbsp;
