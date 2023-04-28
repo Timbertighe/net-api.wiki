@@ -43,6 +43,7 @@ with SqlServer(server=SQL_SERVER, db=DATABASE, table=TABLE_NAME) as my_sql:
 
 ### Read
     The read() method requires passing a field (SQL column) and the value in that field.
+    Set the 'field' and 'value' to empty strings to return all entries in the table
     The SQL server will find all matching records and return them.
 
 ```python
