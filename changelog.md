@@ -1,5 +1,10 @@
 # Changelog
 
+## May 2023
+    Added the security module, including:
+    * Encryption/decryption of secrets (used to access end devices)
+    * Basic API authentication
+
 ## April 2023
     Created endpoints, which return dummy data
     Added an SQL module
