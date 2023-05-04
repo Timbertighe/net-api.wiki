@@ -7,6 +7,12 @@
 
     Added logging of requests to SQL
 
+    Added the ApiCall class
+        This is a template class, that represents the API call
+        Includes error checking, authentication checking, and logging
+        Endpoints create child classes inheriting this parent class
+
+
 ## April 2023
     Created endpoints, which return dummy data
     Added an SQL module
