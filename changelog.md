@@ -13,7 +13,9 @@
         Endpoints create child classes inheriting this parent class
         Migrated all endpoints to this model
 
-   Consolidated endpoint module files to simplify the project
+    Consolidated endpoint module files to simplify the project
+
+    Moved configuration to a YAML file
 
 
 ## April 2023
