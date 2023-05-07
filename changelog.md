@@ -13,6 +13,8 @@
         Endpoints create child classes inheriting this parent class
         Migrated all endpoints to this model
 
+   Consolidated endpoint module files to simplify the project
+
 
 ## April 2023
     Created endpoints, which return dummy data
