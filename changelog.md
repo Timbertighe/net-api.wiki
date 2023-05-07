@@ -11,6 +11,7 @@
         This is a template class, that represents the API call
         Includes error checking, authentication checking, and logging
         Endpoints create child classes inheriting this parent class
+        Migrated all endpoints to this model
 
 
 ## April 2023
