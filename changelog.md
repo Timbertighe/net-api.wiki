@@ -17,6 +17,9 @@
 
     Moved configuration to a YAML file
 
+    Added scheduled tasks
+        Tasks can be run once at a particular date/time, or they can be scheduled to run at an interval of x minutes
+
 
 ## April 2023
     Created endpoints, which return dummy data
