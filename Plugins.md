@@ -23,5 +23,9 @@
 
     These functions will return JSON encoded information to the main API
 
+## Plugin Management
+    The Plugin class in plugins/plugin.py represents plugins.
+    When we need to access a plugin, instantiate this class, and make the calls there
+
 
 
