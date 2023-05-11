@@ -20,6 +20,10 @@
     Added scheduled tasks
         Tasks can be run once at a particular date/time, or they can be scheduled to run at an interval of x minutes
 
+    Added support for plugins
+        These are separate apps, which are reached with RPC calls
+        They are loaded on startup
+
 
 ## April 2023
     Created endpoints, which return dummy data
